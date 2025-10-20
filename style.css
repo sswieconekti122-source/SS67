@@ -1,0 +1,16 @@
+a:link
+{
+    color:aqua;
+}
+a:visited
+{
+    color:aqua;
+}
+a:hover
+{
+    color:blueviolet;
+}
+body
+{
+    text-align: center;
+}
